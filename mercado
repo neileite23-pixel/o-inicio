@@ -1,5 +1,38 @@
 #include <stdio.h>
-int main(void) {
-   printf("Hello, World!\n");
+int main(){
+char produtoA[30] = "produto A";
+char produtoB[30] = "produto B";
+
+unsigner int estoqueA = 1000;
+unsigner int estoqueB = 2000;
+
+float valorA = 10.50;
+float valorB = 25.50;
+
+unsigner int estoqueMinimoA = 500;
+unsigner int estoqueminimoB = 1000;
+
+double valortotalA;
+double valortotalB;
+
+int resultadoA, reultadoB;
+
+//exibir a informacao  dos produtos
+printf("produto %s tem minimo %u\n", produtoA, estoqueA, valorA);
+printf("produto %s tem minimo %u\n", produtoB, estoqueB, valorB);
+
+// comparacao com o valor minimo do estoque
+resultadoA = estoqueA > estoqueminimoA;
+resultadoB = estoqueB > estoqueminimoB;
+
+printf("o produto  %s tem estoque minimo %d/n", produtoA, resultadoA);
+printf("o produto  %s tem estoque minimo %d/n", produtoB, resultadoB);
+
+
+
+
+
+printf("Hello, World!\n");
    return 0;
 }
+]
